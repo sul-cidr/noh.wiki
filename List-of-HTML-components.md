@@ -38,6 +38,16 @@
 {% include image-no-background.html src="/assets/images/nohkan-small.jpg" %}
 ```
 
+## Video container with background
+```html
+{% include video.html src="http://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
+```
+
+## Video container without background
+```html
+{% include video-no-background.html src="http://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
+```
+
 ## Tabs container
 
 ```html
