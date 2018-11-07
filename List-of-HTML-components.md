@@ -58,6 +58,11 @@
 </div>
 ```
 
+## example link within text
+```html
+<a href="/hashitomi/kiri/" target="_blank">
+```
+
 # Levels 1 & 2
 
 ## Section introduction - Level 2
