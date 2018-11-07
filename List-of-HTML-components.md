@@ -60,7 +60,7 @@
 
 ## example link within text
 ```html
-<a href="/hashitomi/kiri/" target="_blank">
+<a href="/hashitomi/kiri/" target="_blank">Link to Hashitomi Kiri</a>
 ```
 
 # Levels 1 & 2
