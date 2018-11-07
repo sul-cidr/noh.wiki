@@ -28,9 +28,14 @@
 </div>
 ```
 
-## Image container
+## Image container with background
 ```html
 {% include image.html src="/assets/images/maibataraki.jpg" %}
+```
+
+## Image container without background
+```html
+{% include image-no-background.html src="/assets/images/nohkan-small.jpg" %}
 ```
 
 ## Tabs container
