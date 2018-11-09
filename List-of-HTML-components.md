@@ -28,6 +28,28 @@
 </div>
 ```
 
+## Introductory table
+
+```html
+<table class="content-table">
+  <tr class="content-table__row content-table__row--header">
+    <td class="content-table__column">Row Header Column 1</td>
+    <td class="content-table__column">Row Header Column 2</td>
+    <td class="content-table__column">Row Header Column 3</td>
+  </tr>
+  <tr class="content-table__row">
+    <td class="content-table__column">Row 1 Column 1</td>
+    <td class="content-table__column">Row 1 Column 2</td>
+    <td class="content-table__column">Row 1 Column 3</td>
+  </tr>
+  <tr class="content-table__row">
+    <td class="content-table__column">Row 2 Column 1</td>
+    <td class="content-table__column">Row 2 Column 2</td>
+    <td class="content-table__column">Row 2 Column 3</td>
+  </tr>
+</table>
+```
+
 ## Image container with background
 ```html
 {% include image.html src="/assets/images/maibataraki.jpg" %}
