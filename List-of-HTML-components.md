@@ -28,7 +28,7 @@
 </div>
 ```
 
-## Introductory table
+## Content table
 
 ```html
 <table class="content-table">
