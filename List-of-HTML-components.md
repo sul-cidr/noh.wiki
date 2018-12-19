@@ -101,7 +101,7 @@
 ```
 
 # Levels 1 & 2
-## Section introduction - Level 1
+## Tabs - Level 1
 
 ```html
 
