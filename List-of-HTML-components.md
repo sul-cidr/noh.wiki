@@ -105,7 +105,7 @@
 
 ```html
 
-<section id="part2" title="Act 1" class="tabbed-narrative">
+<section id="part1" title="Act 1" class="tabbed-narrative">
   <h2>Part II</h2>
   <p>Lorem ipsum dolor sit amet, <time datetime='00:00:30.303' title='00:12:98.987'>consectetur</time> adipisicing
     elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
