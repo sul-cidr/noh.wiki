@@ -105,8 +105,17 @@
 
 ```html
 
-<p>Lorem ipsum dolor sit amet, <time datetime='00:00:10.000' title='00:10:98.987'>consectetur</time> adipisicing
-    elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+<section id="part2" title="Act 1" class="tabbed-narrative">
+  <h2>Part II</h2>
+  <p>Lorem ipsum dolor sit amet, <time datetime='00:00:30.303' title='00:12:98.987'>consectetur</time> adipisicing
+    elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+</section>
+<br />
+<section id="part2" title="Aikyogen" class="tabbed-narrative">
+  <h2>Part II</h2>
+  <p>Lorem ipsum dolor sit amet, <time datetime='00:00:30.303' title='00:12:98.987'>consectetur</time> adipisicing
+    elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+</section>
 ```
 
 ## Section introduction - Level 2
@@ -118,7 +127,7 @@
 </div>
 <div class="section-introduction">
   <div class="section-introduction__term">Text</div>
-  <div class="section-introduction__definition">a sung dialogue between the shite and the jiutai, set in ōnori</div>
+  <div class="section-introduction__definition">a sung dialogue between the shite and the jiutai, set in ōnori</div>
 </div>
 <div class="section-introduction">
   <div class="section-introduction__term">Music</div>
