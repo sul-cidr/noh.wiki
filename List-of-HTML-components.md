@@ -101,6 +101,13 @@
 ```
 
 # Levels 1 & 2
+## Section introduction - Level 1
+
+```html
+
+<p>Lorem ipsum dolor sit amet, <time datetime='00:00:10.000' title='00:10:98.987'>consectetur</time> adipisicing
+    elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+```
 
 ## Section introduction - Level 2
 
