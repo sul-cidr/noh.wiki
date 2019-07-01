@@ -76,18 +76,18 @@
 <div class="tabs-container">
   <div class="tabs-container__links">
     <div class="wrapper">
-      <div id="tabs"></div>
+      <div id="unique_tab_group_id_1"></div>
     </div>
   </div>
   <div class="tabs-container__content">
     <div class="wrapper">
-      <section id="tab-1" title="Tab 1 - Name" class="tabbed-narrative">
+      <section title="Tab 1 - Name" id="unique_section_id_1">
         <p>Tab 1 content</p>
       </section>
-      <section id="tab-2" title="Tab 2 - Name" class="tabbed-narrative">
+      <section title="Tab 2 - Name" id="unique_section_id_2">
         <p>Tab 2 content</p>
       </section>
-      <section id="tab-3" title="Tab 3 - Name" class="tabbed-narrative">
+      <section title="Tab 3 - Name" id="unique_section_id_3">
         <p>Tab 3 content</p>
       </section>
     </div>
