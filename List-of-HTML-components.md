@@ -94,8 +94,19 @@
   </div>
 </div>
 ```
+Note that both the ID for the tab container (`unique_tab_group_id_1` in the example) and the tab section IDs (e.g., `unique_section_id_3`) must be unique on that page.
 
-## example link within text
+## Linking to a specific tab in a tabs container
+```html
+<a href="/shimai-dances/#unique_section_id_3">Link to Kokaji-kuse tab section</a>
+```
+
+## Linking to a tabs container
+```html
+<a href="/shimai-dances/#unique_tab_group_id_1">Link to tab group</a>
+```
+
+## Example link within text (opens a new tab)
 ```html
 <a href="/hashitomi/kiri/" target="_blank">Link to Hashitomi Kiri</a>
 ```
