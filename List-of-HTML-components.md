@@ -52,7 +52,7 @@
 
 ## Image container with background, with optional caption
 ```html
-{% include image.html src="/assets/images/maibataraki.jpg" caption="Dwelling property for Hashitomi." %}
+{% include image.html src="/assets/images/maibataraki.jpg" caption="A dwelling." %}
 ```
 
 ## Image container without background, with optional caption
