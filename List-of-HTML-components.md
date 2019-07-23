@@ -50,15 +50,16 @@
 </table>
 ```
 
-## Image container with background
+## Image container with background, with optional caption
 ```html
-{% include image.html src="/assets/images/maibataraki.jpg" %}
+{% include image.html src="/assets/images/maibataraki.jpg" caption="Dwelling property for Hashitomi." %}
 ```
 
-## Image container without background
+## Image container without background, with optional caption
 ```html
-{% include image-no-background.html src="/assets/images/nohkan-small.jpg" %}
+{% include image-no-background.html src="/assets/images/nohkan-small.jpg" caption="Available at <a href=\"https://nohken.ws.hosei.ac.jp/nohken_material/htmls/index/pages/y17/29.html\">Hōsei University.</a>" %}
 ```
+Note the escaped quotation marks in the caption string. These are needed whenever the caption string for an image container (with or without background) contains double quotes.
 
 ## Video container with background
 ```html
