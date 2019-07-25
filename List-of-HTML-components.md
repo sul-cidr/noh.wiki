@@ -71,6 +71,13 @@ Note the escaped quotation marks in the caption string. These are needed wheneve
 {% include video-no-background.html src="http://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
 ```
 
+## Audio player within a minicard
+Audio player minicards can be added to a set of minicards (within a `<ul class="mini-cards__container">` element) by inserting the following template:
+```html
+{% include audio-clip.html src="link_to_.mp3" text="yo" %}
+```
+where a `<li class="mini-cards__element">` would otherwise be used.
+
 ## Tabs container
 
 ```html
