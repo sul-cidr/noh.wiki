@@ -74,7 +74,7 @@ Note the escaped quotation marks in the caption string. These are needed wheneve
 ## Audio player within a minicard
 Audio player minicards can be added to a set of minicards (within a `<ul class="mini-cards__container">` element) by inserting the following template:
 ```html
-{% include audio-clip.html src="link_to_.mp3" text="yo" %}
+{% include audio-clip.html src="http://d7rcwrflqckpu.cloudfront.net/soundfiles/taiko-yo.m4a" text="yo" %}
 ```
 where a `<li class="mini-cards__element">` would otherwise be used.
 
