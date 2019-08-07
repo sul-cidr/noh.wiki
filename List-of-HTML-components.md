@@ -121,8 +121,8 @@ Note that both the ID for the tab container (`unique_tab_group_id_1` in the exam
 
 ## Example links within a video
 ```html
-<a href="/hashitomi/kiri/#startTime=6:40">Link to Hashitomi Kiri @ 6:40</a>
-<a href="/hashitomi/#startTime=400">Link to Hashitomi Kiri @ 400 seconds (==6:40)</a>
+<a href="/hashitomi/kiri/#startTime=6:40">Link to Hashitomi Kiri (Level 2) @ 6:40</a>
+<a href="/hashitomi/#startTime=400">Link to Hashitomi (Level 1) @ 400 seconds (==6:40)</a>
 ```
 
 ## Example link to open a popout video player
