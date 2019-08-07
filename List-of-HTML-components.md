@@ -119,6 +119,13 @@ Note that both the ID for the tab container (`unique_tab_group_id_1` in the exam
 <a href="/hashitomi/kiri/" target="_blank">Link to Hashitomi Kiri</a>
 ```
 
+## Example link to open a popout video player
+```html
+<a href="javascript:window.open('/popout/hashitomi/#t=01:30,1:38&autoplay&autoclose', 'new', 'width=640,height=360');">Popout Window</a>
+```
+The values `autoplay` and `autoclose` are optional.  The timestamps are in the format `t=<startTime>,<finishTime>` -- each is optional, and will default to the beginning and the end of the video respectively.
+Some additional usage notes and caveats are available [here](https://github.com/sul-cidr/noh/pull/409).
+
 # Levels 1 & 2
 ## Tabs - Level 1
 
