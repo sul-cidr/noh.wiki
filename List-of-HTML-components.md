@@ -133,6 +133,11 @@ The values `autoplay` and `autoclose` are optional.  The timestamps are in the f
 Some additional usage notes and caveats are available [here](https://github.com/sul-cidr/noh/pull/409).
 
 # Levels 1 & 2
+
+## Video links
+
+Within any sidebar content, you can link a chunk of text to a specific time in the video using a `<time>` tag. The `datetime` attribute specifies what time the text should jump the video to, while the content of the `title` attribute will show when the user hovers over the text in the browser.
+
 ## Tabs - Level 1
 
 ```html
