@@ -127,7 +127,7 @@ Note that both the ID for the tab container (`unique_tab_group_id_1` in the exam
 
 ## Example link to open a popout video player
 ```html
-<a href="javascript:window.open('/popout/hashitomi/#t=01:30,1:38&autoplay&autoclose', 'new', 'width=640,height=360');">Popout Window</a>
+<a href="#0" onclick="window.open('/popout/hashitomi/#t=01:30,1:38&autoplay&autoclose', 'new', 'width=640,height=360');">Popout Window</a>
 ```
 The values `autoplay` and `autoclose` are optional.  The timestamps are in the format `t=<startTime>,<finishTime>` -- each is optional, and they will default to the beginning and the end of the video respectively.
 Some additional usage notes and caveats are available [here](https://github.com/sul-cidr/noh/pull/409).
