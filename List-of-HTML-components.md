@@ -50,11 +50,11 @@
 </table>
 ```
 
-## Footnotes (using markdown feature)
+## Footnotes (using Markdown feature)
 - Footnote reference: The format is `[^1]` where the "1" actually can be any string that identifies the footnote. The references will be converted into superscripted numbers in ascending order. **Important:** If the  reference is in an HTML element (usually a `<p>`), then you also must manually edit the enclosing HTML tag to add the attribute `markdown="1"`, e.g., the preceding `<p>` must be changed to `<p markdown="1">`.
 - Footnote content: It's best to add the footnote texts at the very end of the document. The footnotes should be separated by a blank line, and each begins with its identifier as above, followed by a colon, e.g., `[^1]:`. **Note** also that it's best to use [Markdown syntax](https://www.markdownguide.org/basic-syntax/) rather than HTML in the footnotes when you want to add italics (surround the words with `*` rather than `<em></em>`), bold (`**`), line breaks (end the line with two blank spaces, rather than `<br>`), etc.
 
-Example footnote in markdown:
+Example footnotes in Markdown:
 ```
 [^2]: **Yama no ha no kokoro mo shirade yuku tsuki wa uwa no sora nite kage ya taenan**  
       “Will the moon go off into the sky and fade from sight, all unawares of the longing heart at the mountain’s edge?”
