@@ -77,7 +77,9 @@ Note the escaped quotation marks in the caption string. These are needed wheneve
 ```html
 {% include image-scalable.html src="/assets/images/infoicon.png" scale="[1-100%]" align="[left|center]" column_size="[small|medium|large]" %}
 ```
-`align` defaults to `"center"`, `scale` to `"100%"` and `column_size` to `"small"` if not specified.
+* `align` defaults to `"center"`; setting it to `"left"` moves the image to the left edge of the column; note that the width of the column is specified via `column_size`.
+* If `scale` is not set, the image will appear at its actual size. Setting the value from `"1%"` to `"100%"` scales the image to the specified percentage of the enclosing column.
+* `column_size` defaults to `"small"`, which is the width of a standard text column, if not specified. This value is most important when using `align="left"`. `"medium"` and `"large"` may be appropriate on pages with wider-than-normal content columns.
 
 ## Video container with background
 ```html
