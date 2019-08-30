@@ -75,7 +75,7 @@ Note the escaped quotation marks in the caption string. These are needed wheneve
 
 ## Scalable image with left-justify option (no caption)
 ```html
-{% include image-scalable.html src="/assets/images/infoicon.png" scale="[1-100%]" align="[left|center]" column_size="[small|medium|large" %}
+{% include image-scalable.html src="/assets/images/infoicon.png" scale="[1-100%]" align="[left|center]" column_size="[small|medium|large]" %}
 ```
 `align` defaults to `"center"`, `scale` to `"100%"` and `column_size` to `"small"` if not specified.
 
