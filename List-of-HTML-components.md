@@ -73,6 +73,11 @@ Example footnotes in Markdown:
 ```
 Note the escaped quotation marks in the caption string. These are needed whenever the caption string for an image container (with or without background) contains double quotes.
 
+## Simple scalable image (no caption)
+```html
+{% include image-scalable.html src="/assets/images/infoicon.png" scale="[1-100%]" align="[left|center]" %}
+```
+`align` defaults to `"center"` and `scale` to `"100%"` if not specified.
 ## Video container with background
 ```html
 {% include video.html src="http://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
