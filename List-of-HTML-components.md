@@ -32,7 +32,7 @@
 
 ```html
 <table class="content-table">
-  <tr class="content-table__row content-table__row--header">
+  <tr class="content-table__row--header">
     <td class="content-table__column">Row Header Column 1</td>
     <td class="content-table__column">Row Header Column 2</td>
     <td class="content-table__column">Row Header Column 3</td>
@@ -48,6 +48,42 @@
     <td class="content-table__column">Row 2 Column 3</td>
   </tr>
 </table>
+```
+
+## Content table extended options
+
+### Width of entire table
+```html
+<table class="content-table" width="100%">
+```
+Setting `width="100%"` here will stretch the table to fill the entire content space on the page. Otherwise, the individual columns will only use the minimum amount of horizontal space needed.
+
+### Row header style and beige/white background
+```html
+ <tr class="content-table__row[--header] [--beige|--white]">
+```
+`content-table__row--header` will format the row as a header row (beige background, green capitalized text, unique border). Otherwise, use `content-table__row`; if no other class is set, the row colors will alternate beige and white, but these can be set directly by adding a space specifying `--beige` or `--white`, e.g., `content-table__row --beige` or `content-table__row --white`.
+
+### Set column widths by percentage (first row only, applies to entire table)
+```html
+<td class="content-table__column" width="30%">Column 1 text</td>
+<td class="content-table__column" width="70%">Column 2 text</td>
+```
+
+### Center or left-justify individual cells
+```html
+<td class="content-table__column" align="[left|center]">Column 1 text</td>
+```
+
+### Set font of individual cells
+```html
+<td class="content-table__column --greentext">Column 1 text</td>
+```
+The `--greentext` sets the font to the green, capitalized style. Otherwise, the style defaults to the standard serif font.
+
+### Set background color of individual cells
+```html
+<td class="content-table__column [--beige|--white]">Column 1 text</td>
 ```
 
 ## Footnotes (using Markdown feature)
