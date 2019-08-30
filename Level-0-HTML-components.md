@@ -58,9 +58,9 @@ Setting `width="100%"` here will stretch the table to fill the entire content sp
 
 ### Row header style and beige/white background
 ```html
- <tr class="content-table__row[--header] [--beige|--white]">
+ <tr class="content-table__row[--header] [beige|white]">
 ```
-`content-table__row--header` will format the row as a header row (beige background, green capitalized text, unique border). Otherwise, use `content-table__row`; if no other class is set, the row colors will alternate beige and white, but these can be set directly by adding a space specifying `--beige` or `--white`, e.g., `content-table__row --beige` or `content-table__row --white`.
+`content-table__row--header` will format the row as a header row (beige background, green capitalized text, unique border). Otherwise, the `class=` should begin with `"content-table__row"`. If no other class is specified, the row colors will alternate beige and white. The background color can now be set directly, however, by adding a space and specifying `beige` or `white`, e.g., `content-table__row beige` and `content-table__row white` will give the row a beige or white background, respectively.
 
 ### Set column widths by percentage (first row only, applies to entire table)
 ```html
@@ -75,13 +75,13 @@ Setting `width="100%"` here will stretch the table to fill the entire content sp
 
 ### Set font of individual cells
 ```html
-<td class="content-table__column --greentext">Column 1 text</td>
+<td class="content-table__column greentext">Column 1 text</td>
 ```
-The `--greentext` sets the font to the green, capitalized style. Otherwise, the style defaults to the standard serif font.
+The `greentext` sets the font to the green, capitalized style. Otherwise, the style defaults to the standard serif font.
 
 ### Set background color of individual cells
 ```html
-<td class="content-table__column [--beige|--white]">Column 1 text</td>
+<td class="content-table__column [beige|white]">Column 1 text</td>
 ```
 
 ## Footnotes (using Markdown feature)
