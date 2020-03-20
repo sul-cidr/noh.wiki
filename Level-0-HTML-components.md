@@ -92,10 +92,11 @@ Example footnotes in Markdown:
 ```
 [^2]: *Yama no ha no kokoro mo shirade yuku tsuki wa uwa no sora nite kage ya taenan*  
       “Will the moon go off into the sky and fade from sight, all unawares of the longing heart at the mountain’s edge?”
+...
 [^4]: There is another variation in the Noh play from the poem as quoted in Genji. This one is less significant in that it merely changes *honobono mitsuru to honobono mieshi*. I translated the former version “fading out of view”, but a more explicit version would be something like “which one saw vaguely.” *Honobono mieshi* has less explicit agency, and could be rendered, “which appeared vaguely.”
 ```
 ### Footnotes placeholder
-By default, the footnotes are placed in their own section below the main page content and before the footer, expanding so that they occupy portions of the sidebar column as well as the main content column. This is often not a desirable layout; fortunately, it is possible instead to insert the footnotes elsewhere in the main page content by inserting a code block, which also can contain the footnote contents (see above) at the desired location -- **NOTE: this code block should NOT be indented, and the `* footnotes...` line is necessary**:
+By default, the footnotes are placed in their own section below the main page content and before the footer, expanding so that they occupy portions of the sidebar column as well as the main content column. This is often not a desirable layout; fortunately, it is possible instead to insert the footnotes elsewhere in the main page content by inserting a code block, which also can contain the footnote contents (see above) at the desired location -- **NOTE: this code block should NOT be indented, and the `* Footnotes...` line is necessary**:
 ```
     <!-- prettier-ignore -->
     <div markdown="1">
