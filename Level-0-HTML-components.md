@@ -86,7 +86,7 @@ The `greentext` sets the font to the green, capitalized style. Otherwise, the st
 
 ## Footnotes (using Markdown feature)
 - Footnote reference: The format is `[^1]` where the "1" actually can be any string that identifies the footnote. The references will be converted into superscripted numbers in ascending order. **Important:** If the  reference is in an HTML element (usually a `<p>`), then you also must manually edit the enclosing HTML tag to add the attribute `markdown="1"`, e.g., the preceding `<p>` must be changed to `<p markdown="1">`.
-- Footnote content: It's best to add the footnote texts at the very end of the document. The footnotes should be separated by a blank line, and each begins with its identifier as above, followed by a colon, e.g., `[^1]:`. **Note** also that it's best to use [Markdown syntax](https://www.markdownguide.org/basic-syntax/) rather than HTML in the footnotes when you want to add italics (surround the words with `*` rather than `<em></em>`), bold (`**`), line breaks (end the line with two blank spaces (&nbsp;&nbsp;), rather than `<br>`), etc.
+- Footnote content: It's easiest to add the footnote texts in the placeholder `<div>` (see below). The footnotes should be separated by a newline (no need to have blank lines between them, however) and each begins with its identifier as above, followed by a colon, e.g., `[^1]:`. **Note** also that it's best to use [Markdown syntax](https://www.markdownguide.org/basic-syntax/) rather than HTML in the footnotes when you want to add italics (surround the words with `*` rather than `<em></em>`), bold (`**`), line breaks (end the line with two blank spaces (&nbsp;&nbsp;), rather than `<br>`), etc.
 
 Example footnotes in Markdown:
 ```
@@ -96,11 +96,14 @@ Example footnotes in Markdown:
 [^4]: There is another variation in the Noh play from the poem as quoted in Genji. This one is less significant in that it merely changes *honobono mitsuru to honobono mieshi*. I translated the former version “fading out of view”, but a more explicit version would be something like “which one saw vaguely.” *Honobono mieshi* has less explicit agency, and could be rendered, “which appeared vaguely.”
 ```
 ### Footnotes placeholder
-By default, the footnotes will be placed in their own section below the main page content and before the footer, expanding so that they occupy portions of the sidebar column as well as the main content column. This is often not a desirable layout; fortunately, it is possible instead to insert the footnotes elsewhere in the main page content by inserting the following code (including the line beginning with an asterisk) at the desired location -- **NOTE: this code block should NOT be indented, and the `* footnotes...` line is necessary**:
+By default, the footnotes are placed in their own section below the main page content and before the footer, expanding so that they occupy portions of the sidebar column as well as the main content column. This is often not a desirable layout; fortunately, it is possible instead to insert the footnotes elsewhere in the main page content by inserting a code block, which also can contain the footnote contents (see above) at the desired location -- **NOTE: this code block should NOT be indented, and the `* footnotes...` line is necessary**:
 ```
-<div markdown="1">
-* footnotes will be placed here (do not remove this line or indent this div element!)
+    <!-- prettier-ignore -->
+    <div markdown="1">
+* Footnotes must be added below (see https://github.com/sul-cidr/noh/wiki/Level-0-HTML-components#footnotes-using-markdown-feature)
 {:footnotes}
+[^1]: Footnote 1.
+[^2]: Footnote 2.
 </div>
 ```
 
