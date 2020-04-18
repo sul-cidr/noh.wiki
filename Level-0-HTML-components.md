@@ -126,15 +126,22 @@ Note the escaped quotation marks in the caption string. These are needed wheneve
 * If `scale` is not set, the image will appear at its actual size. Setting the value from `"1%"` to `"100%"` scales the image to the specified percentage of the enclosing column.
 * `column_size` defaults to `"small"`, which is the width of a standard text column, if not specified. This value is most important when using `align="left"`. `"medium"` and `"large"` may be appropriate on pages with wider-than-normal content columns.
 
-## Video container with background
-```html
-{% include video.html src="https://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
-```
+## Video containers
 
-## Video container without background
+There are two options for video containers: `video.html` provides a beige background with a small border around the video player, whereas `video-no-background.html` has no background and no border around the video player. The containers support the same parameters. These are:
+
+- `src=` The link to the video file (.mp4) to be played (required)
+- `link=` A short descriptive text that appears in the upper right, next to the "i" info icon, if present (optional)
+- `title=` Large text that appears in the top left when the info "i" icon is hovered/clicked (optional)
+- `paragraph[1,2,3]` Three levels of smaller text that appear below the title (if present) when the info "i" icon is hovered/clicked (optional)
+
+### A simple example of a video player with no background:
+
 ```html
 {% include video-no-background.html src="https://d7rcwrflqckpu.cloudfront.net/bh626gj8179_sl.mp4" %}
 ```
+
+Replace `video-no-background.html` with `video.html` to place the background behind the player. Note that the "i" info icon will only be present if the `title` or `paragraph[1,2,3]` parameters are provided.
 
 ## Audio player within a minicard
 Audio player minicards can be added to a set of minicards (within a `<ul class="mini-cards__container">` element) by inserting the following template:
