@@ -133,7 +133,7 @@ There are two options for video containers: `video.html` provides a beige backgr
 - `src=` The link to the video file (.mp4) to be played (required)
 - `link=` A short descriptive text that appears in the upper right, next to the "i" info icon, if present (optional)
 - `title=` Large text that appears in the top left when the info "i" icon is hovered/clicked (optional)
-- `paragraph[1,2,3]` Three levels of smaller text that appear below the title (if present) when the info "i" icon is hovered/clicked (optional)
+- `paragraph[1,2,3]=` Three levels of smaller text that appear below the title (if present) when the info "i" icon is hovered/clicked (optional)
 
 ### A simple example of a video player with no background:
 
